@@ -1,0 +1,28 @@
+.canvas-view {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.canvas-header {
+  padding: 12px 20px;
+  background: #2d2d2d;
+  border-bottom: 2px solid #4a4a4a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.canvas-controls {
+  display: flex;
+  gap: 12px;
+}
+
+.canvas-container {
+  flex: 1;
+  overflow: hidden;
+  background: #1a1a1a;
+}
+
